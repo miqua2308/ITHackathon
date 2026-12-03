@@ -8,7 +8,6 @@ The pieces are outlines taken from three real trouser pattern exports (Gerber Ac
 combined into 1000 different sets.
 
 | | |
-|---|---|
 | Files | 1000 input files, `train/set_000000.json` ... `train/set_000999.json` |
 | Fabric | `L = 6000` mm, `W = 1500` mm (same in every file) |
 | Piece types per file | 6 to 16 |
