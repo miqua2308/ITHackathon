@@ -4,10 +4,10 @@
 one garment-like **set** of pattern pieces; a solver must place as many complete sets as possible on a 6000 x 1500 mm
 fabric, rotating pieces freely but never flipping them, with at least 1 mm between any two pieces.
 
-The pieces are outlines taken from three real trouser pattern exports (Gerber AccuMark), then scaled and mirrored and
-combined into 1000 different sets.
+## Overview
 
-| | |
+| Property | Value |
+|---|---|
 | Files | 1000 input files, `train/set_000000.json` ... `train/set_000999.json` |
 | Fabric | `L = 6000` mm, `W = 1500` mm (same in every file) |
 | Piece types per file | 6 to 16 |
